@@ -1,1 +1,13 @@
-# Task Progress: Fix Vite React Portfolio\n\nCompleted:\n- [x] npm install (initial)\n- [x] npm run start (failed due to missing deps)\n\nRemaining:\n- [ ] Edit package.json: Add missing dev deps (@vitejs/plugin-react, tailwindcss, postcss, autoprefixer)\n- [ ] npm install (update deps)\n- [ ] npm run start (verify dev server)\n- [ ] Open localhost:5173
+# Push Changes to GitHub and Prepare Netlify Deploy
+
+## Steps:
+- [ ] Stage changes (git add .)
+- [ ] Commit changes (git commit -m "Update Contact.jsx and README.md")
+- [ ] Push to origin main (git push origin main)
+- [ ] Verify on GitHub repo
+- [ ] Build project (npm run build)
+- [ ] Deploy to Netlify (connect repo or drag /dist)
+
+**Netlify note:** After push to main, if Netlify site connected to repo, auto-deploys. Otherwise connect at netlify.com or drag /dist to netlify.com/drop.
+
+Updated TODO.md with progress tracking.
