@@ -1,0 +1,1 @@
+# Task Progress: Fix Vite React Portfolio\n\nCompleted:\n- [x] npm install (initial)\n- [x] npm run start (failed due to missing deps)\n\nRemaining:\n- [ ] Edit package.json: Add missing dev deps (@vitejs/plugin-react, tailwindcss, postcss, autoprefixer)\n- [ ] npm install (update deps)\n- [ ] npm run start (verify dev server)\n- [ ] Open localhost:5173
